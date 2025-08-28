@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# 環境変数
+.env
+
+# macOS
+.DS_Store
+
+# 出力ファイル
+*.csv
+*.json
+
+# 不要なファイル
+few_shot_classification.py
+few_shot_examples/
+
+# 画像フォルダの中身
+studio_photos/*
+!studio_photos/.gitkeep
